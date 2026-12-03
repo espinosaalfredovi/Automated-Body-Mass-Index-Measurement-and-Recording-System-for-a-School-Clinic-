@@ -1,0 +1,19 @@
+{
+  "name": "school-clinic-bmi-system",
+  "version": "1.0.0",
+  "description": "Development server and simulator for School Clinic BMI Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --check server.js && node --check simulator.js && node --check password_hash.js && node --check measurement_confirmation.js && node ../tests/password_hash.test.js && node ../tests/measurement_confirmation.test.js && node --check ../frontend/js/api.js && node --check ../frontend/js/auth.js && node --check ../frontend/js/app.js && node --check ../frontend/js/dashboard.js && node --check ../frontend/js/students.js && node --check ../frontend/js/student-profile.js && node --check ../frontend/js/measurement.js && node --check ../frontend/js/activity-logs.js && node --check ../frontend/js/devices.js && node --check ../frontend/js/research.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "author": "Senior Full-Stack Developer",
+  "license": "MIT"
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f9fa">
+    <title>Dashboard overview | RTS-Clinic</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="dashboard">
+    <main class="page-shell">
+        <section class="page-heading">
+            <div><p class="eyebrow">CLINIC MANAGEMENT</p><h1>Dashboard overview</h1></div>
+            <div class="page-actions">
+                <a class="btn btn-secondary" data-assessment-access hidden href="research.html">Doctor assessment</a>
+                <a class="btn btn-primary" href="students.html">View student records <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+        <section class="stats-cards" id="statsCards" aria-label="Clinic statistics">
+            <article class="stat-card"><span class="stat-label">Total students</span><strong class="stat-number" id="numTotalStudents">—</strong><span class="stat-caption">Registered student records</span></article>
+            <article class="stat-card"><span class="stat-label">Total measurements</span><strong class="stat-number" id="numTotalMeasurements">—</strong><span class="stat-caption">All recorded clinic visits</span></article>
+            <article class="stat-card"><span class="stat-label">Measured today</span><strong class="stat-number" id="numTodayMeasurements">—</strong><span class="stat-caption">Visits recorded today</span></article>
+            <article class="stat-card"><span class="stat-label">Assessments</span><strong class="stat-number" id="numAssessments">—</strong><span class="stat-caption">Saved clinic evaluations</span></article>
+        </section>
+        <section class="content-card table-card">
+            <div class="section-heading"><div><h2>Recent measurements</h2></div><a class="text-link" href="measurement.html">View measurements →</a></div>
+            <div class="table-container">
+                <table>
+                    <thead><tr><th>STUDENT</th><th>COURSE / YEAR</th><th>HEIGHT</th><th>WEIGHT</th><th>BMI</th><th>BMI CLASS</th><th>DATE</th></tr></thead>
+                    <tbody id="measurementTableBody"><tr><td colspan="7" class="table-message">Loading recent measurements…</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+        <aside class="privacy-reminder"><span class="privacy-icon" aria-hidden="true">i</span><div><strong>Privacy reminder</strong><p>Student health information is confidential. Access and share records only for authorized clinic purposes.</p></div></aside>
+        <div id="dashboardMessage" class="inline-message" hidden></div>
+    </main>
+    <script src="js/api.js"></script><script src="js/auth.js"></script><script src="js/app.js"></script><script src="js/dashboard.js"></script>
+</body>
+</html>
