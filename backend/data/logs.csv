@@ -1,4 +1,2 @@
 log_id,timestamp,event,details
-LOG-001,2026-11-24T10:30:00,system_start,System initialized
-LOG-002,2026-11-24T10:30:15,user_login,"admin,Staff login successful"
-LOG-003,2026-11-24T10:31:00,measurement_completed,"STU-001,Weight: 52.3kg, Height: 158.0cm, BMI: 20.8"
+
