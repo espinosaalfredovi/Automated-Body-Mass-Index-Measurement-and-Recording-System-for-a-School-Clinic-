@@ -1,6 +1,6 @@
 # My Final Project Audit Report
 
-**Project:** RTS-Clinic school clinic BMI system  
+**Project:** school clinic BMI system  
 **Audit scope:** Reorganized workspace, firmware, development server, frontend, SD deployment files, and documentation.
 
 I wrote this as a source-level audit so you can see what I reviewed, what I changed, and what still needs testing. This is a historical snapshot from before I moved the app folders and initialized Git. The current dashboard source is in `frontend/`; the Node.js development server and local CSV data are in `backend/`. Older `main/` paths below describe the layout at the time of this audit.
