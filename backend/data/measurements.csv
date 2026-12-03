@@ -1,3 +1,1 @@
 measurement_id,student_id,weight,height,bmi,bmi_classification,date,time,status,source
-MEAS-001,STU-001,52.3,158.0,20.8,Normal,2026-11-24,10:30:00,completed,ESP32
-MEAS-002,STU-002,48.7,162.0,18.5,Normal,2026-11-24,09:45:00,completed,ESP32
