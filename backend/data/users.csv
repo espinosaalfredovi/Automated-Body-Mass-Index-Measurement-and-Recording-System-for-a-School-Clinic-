@@ -1,4 +1,0 @@
-id,username,password_hash,full_name,role,status,created_at
-"ADMIN-001","admin","$2b$10$N.zQlLl2pYg7QqLlLlLlLOOI.f.cGZnOZnPJH0eFL7E.oL4PEeCyC","System Administrator","admin",disabled,2026-01-15
-STAFF-001,staff1,"$2b$10$N.zQlLl2pYg7QqLlLlLlLOOI.f.cGZnOZnPJH0eFL7E.oL4PEeCyC","Clinic Staff",staff,active,2026-01-15
-"DOCTOR-001","doctor1","$2b$10$N.zQlLl2pYg7QqLlLlLlLOOI.f.cGZnOZnPJH0eFL7E.oL4PEeCyC","Doctor","doctor",active,2026-01-15

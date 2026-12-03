@@ -1,2 +1,0 @@
-evaluation_id,student_id,measurement_id,automated_weight,reference_weight,automated_height,reference_height,automated_bmi,reference_bmi,measurement_date,evaluator,absolute_error,absolute_percentage_error
-EVAL-001,STU-001,MEAS-001,52.3,53.0,158.0,160.0,20.8,20.6,2026-11-24,Dr. Smith,0.7,1.32
