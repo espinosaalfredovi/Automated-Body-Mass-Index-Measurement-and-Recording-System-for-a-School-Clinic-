@@ -1,4 +1,1 @@
 student_id,qr_code_id,first_name,middle_name,last_name,grade_level,section,date_of_birth,age,sex,registration_date
-STU-001,QR-001,John,Middle,Doe,7,A,2015-03-15,11,M,2026-01-15
-STU-002,QR-002,Jane,Smith,Williams,8,B,2014-07-22,12,F,2026-01-15
-STU-003,QR-003,Michael,John,Brown,7,A,2016-01-10,10,M,2026-01-15
