@@ -17,19 +17,6 @@ I split the hardware work between two devices:
 - `firmware/`: ESP32 server and sensor sketches.
 - `sd_card_deployment/`: web files and header-only CSV templates for the SD card.
 
-## Before uploading to GitHub
-
-I keep the local firmware credentials file and `backend/data/*.csv` out of Git because they can contain credentials and personal or health records. Keep them out of commits, even for private repositories. I included only header-only templates in `sd_card_deployment/csv/` for preparing a fresh SD card.
-
-Before your first commit, review `git status` and confirm that Git ignores the local files:
-
-```powershell
-git status --short
-git check-ignore -v firmware/esp32_server/secrets.h backend/data/users.csv
-```
-
-Do not use `git add -f` on local credentials or data files.
-
 ## Important firmware status
 
 I implemented ESP32 #1 to start the access point, initialize CSV files, serve files from the SD card, and receive live sensor readings over UART. It supports browser sign-in with PBKDF2-SHA256 hashes and in-memory sessions. Once signed in, the dashboard can request statistics, student records, measurement history, research evaluations, and device status; superadmins can also manage accounts and read activity logs. The HTTP connection is unencrypted, so use disposable test data only.
